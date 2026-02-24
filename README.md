@@ -1,16 +1,12 @@
-## Hi there 👋
-
-<!--
-**Davikkj22/Davikkj22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+👋 Olá, eu sou o Davi!
+🎓 Tenho 17 anos e faço curso de T.I (Tecnologia da Informação)
+💻 Apaixonado por tecnologia, computadores e tudo que envolve programação
+🚀 Sempre buscando aprender mais e evoluir minhas habilidades
+🎯 Focado em crescer na área de desenvolvimento e infraestrutura
+🛠️ Atualmente estudando:
+Lógica de Programação
+Hardware e manutenção
+Redes e sistemas
+Desenvolvimento de software
+📚 Sempre aprendendo algo novo
+⚡ Determinado a construir meu futuro na tecnologia
